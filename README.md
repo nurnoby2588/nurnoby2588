@@ -1,3 +1,11 @@
+
+<p align="center">
+  <img src="./assets/github-banner.png" width="100%" alt="GitHub Banner" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Nurnoby Rahaman</h1>
+<h3 align="center">A passionate full stack developer from BD</h3>
+
 <h1 align="center">Hi 👋, I'm Nurnoby Rahaman</h1>
 <h3 align="center">A passionate full stack developer from BD</h3>
 

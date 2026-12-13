@@ -30,7 +30,7 @@
 
 ## 🚀 Featured Projects
 
-### 🛒 [Multi Vendor Platform](https://multivendorforntend.vercel.app/)
+### 🛒 [Multi Vendor Platform](https://cartboat.com/)
 A multi-vendor web application that I'm currently working on.
 
 ### 💬 Real-time Multi-room Chat

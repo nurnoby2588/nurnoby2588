@@ -6,9 +6,6 @@
 <h1 align="center">Hi 👋, I'm Nurnoby Rahaman</h1>
 <h3 align="center">A passionate full stack developer from BD</h3>
 
-<h1 align="center">Hi 👋, I'm Nurnoby Rahaman</h1>
-<h3 align="center">A passionate full stack developer from BD</h3>
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nurnoby2588&label=Profile%20views&color=0e75b6&style=flat" alt="nurnoby2588" /> </p>
 
 - 🔭 I’m currently working on [Multi vendor](https://multivendorforntend.vercel.app/)

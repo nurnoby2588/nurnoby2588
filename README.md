@@ -35,6 +35,8 @@ A multi-vendor marketplace for Bangladesh that I'm currently working on.
 
 `Next.js`
 
+- Centralized catalog for categories, products and variants
+- Dropshipping support
 - Vendor shops with storefront, POS, accounts and courier booking
 - Product discovery with category, brand, price and color filters
 - Flash deals, new arrivals and pre-owned product sections

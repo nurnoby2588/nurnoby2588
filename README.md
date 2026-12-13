@@ -30,8 +30,15 @@
 
 ## 🚀 Featured Projects
 
-### 🛒 [Multi Vendor Platform](https://cartboat.com/)
-A multi-vendor web application that I'm currently working on.
+### 🛒 [CartBoat](https://cartboat.com/)
+A multi-vendor marketplace for Bangladesh that I'm currently working on.
+
+`Next.js`
+
+- Vendor shops with storefront, POS, accounts and courier booking
+- Product discovery with category, brand, price and color filters
+- Flash deals, new arrivals and pre-owned product sections
+- Checkout with SSLCommerz payments and cash on delivery
 
 ### 💬 Real-time Multi-room Chat
 `Next.js` `Node.js` `Express` `Socket.IO` `MongoDB` `Tailwind CSS`
